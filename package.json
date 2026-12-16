@@ -1,0 +1,10 @@
+{
+  "name": "foundation-notes",
+  "private": true,
+  "scripts": {
+    "preview": "node preview.cjs"
+  },
+  "dependencies": {
+    "markdown-it": "^14.1.0"
+  }
+}
